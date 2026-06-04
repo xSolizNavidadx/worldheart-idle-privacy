@@ -1,0 +1,36 @@
+PRIVACY POLICY — FIX (free, no GitHub Pro)
+============================================
+
+Your main game repo can stay PRIVATE.
+This folder is ONLY the privacy page (one HTML file).
+
+GITHUB DESKTOP (you have this open):
+------------------------------------
+1. File → Add local repository
+2. Choose folder: C:\Users\jss69\worldheart-idle-privacy
+3. If asked, create repository here → OK
+4. Summary: "Privacy policy page" → Commit to main
+5. Click PUBLISH REPOSITORY
+   - Name: worldheart-idle-privacy
+   - IMPORTANT: UNCHECK "Keep this code private"  → must be PUBLIC
+   - Publish
+
+ON GITHUB.COM (browser):
+------------------------
+6. Open: https://github.com/YOUR_USERNAME/worldheart-idle-privacy
+7. Settings → Pages (left side)
+8. Source: Deploy from a branch
+9. Branch: main   Folder: / (root)   Save
+10. Wait 2-5 minutes. Copy the green link:
+    https://YOUR_USERNAME.github.io/worldheart-idle-privacy/
+
+GOOGLE PLAY:
+------------
+11. Play Console → App content → Privacy policy
+12. Paste that https link → Save
+
+PREVIEW ON YOUR PC:
+-------------------
+Double-click index.html in this folder (opens in browser).
+
+DO NOT use Settings → Pages on private "worldheart-idle" — that asks for paid upgrade.
